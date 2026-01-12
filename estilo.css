@@ -1,0 +1,26 @@
+body{
+    margin: 0;
+}
+header{
+    background: rgb(252, 254, 255);
+    padding: 20px;
+}
+
+header h1{
+    margin: 0;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: grey;
+    padding: 10px;
+}
+main{
+    background-image: url(img/649af7b6e6cfcc41f57a3cd1_Fachada-temuco\ 4.png);
+    height: 400%;
+}
+footer{
+    background: grey;
+    text-align: center;
+}
